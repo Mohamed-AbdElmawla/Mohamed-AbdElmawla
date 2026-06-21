@@ -27,29 +27,6 @@ When I’m not shipping code, I’m coaching competitive-programming teams.
 
 ---
 
-## GitHub Analytics  📈
-
-<p align="center">
-
-<!-- Profile details (contributions, stars, forks, issues, PRs) -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mohamed-AbdElmawla&theme=default" alt="Profile Details" />
-
-<!-- Top languages by repo count -->
-<br/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mohamed-AbdElmawla&theme=default" alt="Top Languages by Repo" />
-
-<!-- Top languages by commit -->
-<br/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mohamed-AbdElmawla&theme=default" alt="Top Languages by Commit" />
-
-<!-- Contribution streak, stars, followers … as trophies -->
-<br/>
-<img src="https://github-profile-trophy.vercel.app/?username=Mohamed-AbdElmawla&theme=flat&no-frame=true&margin-w=5" alt="Trophies" />
-
-</p>
-
----
-
 ## Contact
 * **Email** mabdelmawla23@gmail.com  
 * **LinkedIn** [linkedin.com/in/mohamed-abdelmawla-851264218](https://www.linkedin.com/in/mohamed-abdelmawla-851264218)
